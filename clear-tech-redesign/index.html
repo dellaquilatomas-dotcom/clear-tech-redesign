@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Transforma tu negocio con soluciones IT personalizadas. Aumenta tu productividad 40% con nuestros servicios de consultoría, desarrollo y soporte técnico.">
+    <meta name="keywords" content="servicios IT, consultoría tecnológica, desarrollo de software, infraestructura cloud, ciberseguridad">
+    <meta property="og:title" content="Clear-Tech - Soluciones IT que Transforman tu Negocio">
+    <meta property="og:description" content="500+ empresas confían en nosotros. Descubre cómo podemos optimizar tu infraestructura tecnológica.">
+    <meta name="theme-color" content="#1e40af">
+    <title>Clear-Tech - Soluciones IT que Transforman tu Negocio</title>
+    
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Estilos -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav__brand">
+                <img src="logo-cleartech.svg" alt="Clear-Tech Logo" class="nav__logo">
+            </div>
+            <ul class="nav__menu" id="nav-menu">
+                <li class="nav__item">
+                    <a href="#servicios" class="nav__link">Servicios</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#casos" class="nav__link">
+                        <i class="fas fa-trophy nav__icon"></i>
+                        Casos de Éxito
+                    </a>
+                </li>
+                <li class="nav__item">
+                    <a href="#testimonios" class="nav__link">Testimonios</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#contacto" class="nav__link">Contacto</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#calendario" class="nav__link nav__cta">
+                        <i class="fas fa-calendar-alt"></i>
+                        Consulta Gratuita
+                    </a>
+                </li>
+            </ul>
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- CTA Sticky -->
+    <div class="cta-sticky" id="cta-sticky">
+        <div class="cta-sticky__content">
+            <div class="cta-sticky__text">
+                <i class="fas fa-rocket"></i>
+                <span>¿Listo para transformar tu empresa?</span>
+            </div>
+            <a href="#calendario" class="btn btn--primary btn--small">
+                <i class="fas fa-calendar-alt"></i>
+                Consulta Gratuita
+            </a>
+        </div>
+        <button class="cta-sticky__close" id="cta-close">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero__background">
+            <div class="hero__particles"></div>
+            <div class="hero__grid"></div>
+        </div>
+        <div class="hero__overlay"></div>
+        <div class="hero__content container">
+            <div class="hero__badge">
+                <i class="fas fa-award"></i>
+                <span>Líder en Transformación Digital</span>
+            </div>
+            <h1 class="hero__title">
+                <span class="hero__title-line">Transforma tu negocio</span>
+                <span class="hero__title-line hero__title-accent">con tecnología que funciona</span>
+            </h1>
+            <p class="hero__subtitle">Soluciones IT personalizadas que aumentan tu productividad en un 40% y reducen costos operativos hasta un 35%</p>
+            <div class="hero__cta">
+                <a href="#calendario" class="btn btn--primary btn--pulse">
+                    <i class="fas fa-calendar-alt"></i>
+                    Consulta Gratuita
+                </a>
+                <a href="#casos" class="btn btn--secondary">
+                    <i class="fas fa-chart-line"></i>
+                    Ver Casos de Éxito
+                </a>
+            </div>
+            <div class="hero__trust">
+                <div class="hero__trust-item">
+                    <i class="fas fa-users"></i>
+                    <span>500+ empresas confían en nosotros</span>
+                </div>
+                <div class="hero__trust-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Respuesta en menos de 2 horas</span>
+                </div>
+                <div class="hero__trust-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>100% confidencial y seguro</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero__scroll-indicator">
+            <div class="scroll-arrow">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners & Certifications Section -->
+    <section class="partners">
+        <div class="container">
+            <div class="partners__header">
+                <h2 class="partners__title">Certificaciones y Partners Oficiales</h2>
+                <p class="partners__subtitle">Avalados por los líderes tecnológicos mundiales</p>
+            </div>
+            <div class="partners__grid">
+                <div class="partner__card">
+                    <div class="partner__logo">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div class="partner__info">
+                        <h3>ISO 27001</h3>
+                        <p>Seguridad de la Información</p>
+                    </div>
+                </div>
+                <div class="partner__card">
+                    <div class="partner__logo">
+                        <i class="fab fa-microsoft"></i>
+                    </div>
+                    <div class="partner__info">
+                        <h3>Microsoft Partner</h3>
+                        <p>Soluciones Azure</p>
+                    </div>
+                </div>
+                <div class="partner__card">
+                    <div class="partner__logo">
+                        <i class="fab fa-google"></i>
+                    </div>
+                    <div class="partner__info">
+                        <h3>Google Cloud</h3>
+                        <p>Partner Oficial</p>
+                    </div>
+                </div>
+                <div class="partner__card">
+                    <div class="partner__logo">
+                        <i class="fab fa-aws"></i>
+                    </div>
+                    <div class="partner__info">
+                        <h3>AWS Partner</h3>
+                        <p>Infraestructura Cloud</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios Section -->
+    <section class="services" id="servicios">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">Nuestros Servicios</h2>
+                <p class="section__subtitle">Soluciones completas para cada necesidad tecnológica de tu empresa</p>
+            </div>
+            <div class="services__grid">
+                <div class="service__card">
+                    <div class="service__icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3 class="service__title">Consultoría IT Estratégica</h3>
+                    <p class="service__description">Analizamos tu infraestructura actual y diseñamos la estrategia tecnológica perfecta para tu negocio</p>
+                    <div class="service__benefit">Ahorra hasta 30% en costos operativos</div>
+                    <a href="#contacto" class="service__link">Saber más</a>
+                </div>
+                
+                <div class="service__card">
+                    <div class="service__icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="service__title">Desarrollo de Software</h3>
+                    <p class="service__description">Desarrollamos aplicaciones personalizadas que se adaptan exactamente a tus procesos</p>
+                    <div class="service__benefit">Automatiza tareas repetitivas y aumenta la eficiencia</div>
+                    <a href="#contacto" class="service__link">Saber más</a>
+                </div>
+                
+                <div class="service__card">
+                    <div class="service__icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3 class="service__title">Infraestructura Cloud</h3>
+                    <p class="service__description">Moderniza tu infraestructura con soluciones cloud seguras y escalables</p>
+                    <div class="service__benefit">Reduce costos y mejora la flexibilidad operativa</div>
+                    <a href="#contacto" class="service__link">Saber más</a>
+                </div>
+                
+                <div class="service__card">
+                    <div class="service__icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="service__title">Ciberseguridad</h3>
+                    <p class="service__description">Implementamos las mejores prácticas de seguridad para proteger tus datos y sistemas</p>
+                    <div class="service__benefit">Duerme tranquilo sabiendo que tu empresa está protegida</div>
+                    <a href="#contacto" class="service__link">Saber más</a>
+                </div>
+                
+                <div class="service__card">
+                    <div class="service__icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="service__title">Soporte 24/7</h3>
+                    <p class="service__description">Nuestro equipo está listo para resolver cualquier problema, cuando lo necesites</p>
+                    <div class="service__benefit">Mínimo tiempo de inactividad, máximo rendimiento</div>
+                    <a href="#contacto" class="service__link">Saber más</a>
+                </div>
+                
+                <div class="service__card">
+                    <div class="service__icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3 class="service__title">Migración de Datos</h3>
+                    <p class="service__description">Transferimos tus datos de forma segura y sin interrupciones en tu operación</p>
+                    <div class="service__benefit">Cero pérdida de información, cero estrés</div>
+                    <a href="#contacto" class="service__link">Saber más</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Casos de Éxito Section -->
+    <section class="success-cases" id="casos">
+        <div class="container">
+            <div class="section__header">
+                <div class="section__badge">
+                    <i class="fas fa-trophy"></i>
+                    <span>Casos de Éxito Reales</span>
+                </div>
+                <h2 class="section__title">Resultados que Transforman Empresas</h2>
+                <p class="section__subtitle">Descubre cómo hemos ayudado a más de 500 empresas a alcanzar sus objetivos tecnológicos</p>
+            </div>
+            
+            <!-- Métricas Destacadas -->
+            <div class="metrics__showcase">
+                <div class="metric__card">
+                    <div class="metric__icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="metric__number" data-target="40">0</div>
+                    <div class="metric__description">% aumento en productividad</div>
+                    <div class="metric__trend">
+                        <i class="fas fa-arrow-up"></i>
+                        <span>+15% vs año anterior</span>
+                    </div>
+                </div>
+                <div class="metric__card">
+                    <div class="metric__icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="metric__number" data-target="99">0</div>
+                    <div class="metric__description">.9% uptime garantizado</div>
+                    <div class="metric__trend">
+                        <i class="fas fa-check-circle"></i>
+                        <span>24/7 monitoreo</span>
+                    </div>
+                </div>
+                <div class="metric__card">
+                    <div class="metric__icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <div class="metric__number" data-target="500">0</div>
+                    <div class="metric__description">+ proyectos exitosos</div>
+                    <div class="metric__trend">
+                        <i class="fas fa-star"></i>
+                        <span>98% satisfacción</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Casos de Estudio Interactivos -->
+            <div class="cases__grid">
+                <div class="case__card case__card--featured">
+                    <div class="case__header">
+                        <div class="case__logo">
+                            <img src="https://via.placeholder.com/60x60/1e40af/ffffff?text=TS" alt="TechStart">
+                        </div>
+                        <div class="case__company">
+                            <h3>TechStart</h3>
+                            <p>Startup Tecnológica</p>
+                        </div>
+                        <div class="case__result">
+                            <span class="result__number">-35%</span>
+                            <span class="result__label">Reducción de Costos</span>
+                        </div>
+                    </div>
+                    <div class="case__content">
+                        <h4 class="case__title">Transformación Cloud Completa</h4>
+                        <p class="case__description">Migración exitosa de infraestructura obsoleta a Azure, reduciendo costos operativos y mejorando la escalabilidad.</p>
+                        <div class="case__metrics">
+                            <div class="case__metric">
+                                <span class="metric__value">$17,500</span>
+                                <span class="metric__label">Ahorro mensual</span>
+                            </div>
+                            <div class="case__metric">
+                                <span class="metric__value">45%</span>
+                                <span class="metric__label">Aumento productividad</span>
+                            </div>
+                            <div class="case__metric">
+                                <span class="metric__value">6 meses</span>
+                                <span class="metric__label">ROI completo</span>
+                            </div>
+                        </div>
+                        <div class="case__testimonial">
+                            <p>"Clear-Tech transformó completamente nuestra operación. Los resultados superaron nuestras expectativas."</p>
+                            <cite>- María González, CEO</cite>
+                        </div>
+                    </div>
+                    <div class="case__cta">
+                        <a href="#contacto" class="btn btn--outline">Ver Caso Completo</a>
+                    </div>
+                </div>
+                
+                <div class="case__card">
+                    <div class="case__header">
+                        <div class="case__logo">
+                            <img src="https://via.placeholder.com/60x60/10b981/ffffff?text=RC" alt="RetailCorp">
+                        </div>
+                        <div class="case__company">
+                            <h3>RetailCorp</h3>
+                            <p>Cadena de Retail</p>
+                        </div>
+                        <div class="case__result">
+                            <span class="result__number">+60%</span>
+                            <span class="result__label">Crecimiento</span>
+                        </div>
+                    </div>
+                    <div class="case__content">
+                        <h4 class="case__title">Sistema de Gestión Integrado</h4>
+                        <p class="case__description">Desarrollo de plataforma unificada que conecta todas las tiendas y optimiza la gestión de inventario.</p>
+                        <div class="case__metrics">
+                            <div class="case__metric">
+                                <span class="metric__value">60%</span>
+                                <span class="metric__label">Crecimiento</span>
+                            </div>
+                            <div class="case__metric">
+                                <span class="metric__value">30%</span>
+                                <span class="metric__label">Reducción errores</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="case__card">
+                    <div class="case__header">
+                        <div class="case__logo">
+                            <img src="https://via.placeholder.com/60x60/8b5cf6/ffffff?text=LP" alt="LogiPro">
+                        </div>
+                        <div class="case__company">
+                            <h3>LogiPro</h3>
+                            <p>Logística</p>
+                        </div>
+                        <div class="case__result">
+                            <span class="result__number">-75%</span>
+                            <span class="result__label">Reducción Fallos</span>
+                        </div>
+                    </div>
+                    <div class="case__content">
+                        <h4 class="case__title">Automatización de Procesos</h4>
+                        <p class="case__description">Implementación de IA para optimizar rutas de entrega y reducir fallos operativos.</p>
+                        <div class="case__metrics">
+                            <div class="case__metric">
+                                <span class="metric__value">75%</span>
+                                <span class="metric__label">Menos fallos</span>
+                            </div>
+                            <div class="case__metric">
+                                <span class="metric__value">25%</span>
+                                <span class="metric__label">Ahorro combustible</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="cases__cta">
+                <a href="#contacto" class="btn btn--primary btn--large">
+                    <i class="fas fa-rocket"></i>
+                    ¿Quieres ser nuestro próximo caso de éxito?
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios Section -->
+    <section class="testimonials" id="testimonios">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">Lo que dicen nuestros clientes</h2>
+                <p class="section__subtitle">Más de 500 empresas confían en nosotros. Descubre por qué.</p>
+            </div>
+            <div class="testimonials__carousel">
+                <div class="testimonial__card">
+                    <div class="testimonial__content">
+                        "Clear-Tech no solo resolvió nuestros problemas técnicos, sino que nos ayudó a crecer 60% en el último año. Su enfoque estratégico es excepcional."
+                    </div>
+                    <div class="testimonial__author">
+                        <img src="https://via.placeholder.com/60x60/1e40af/ffffff?text=MG" alt="María González" class="testimonial__photo">
+                        <div class="testimonial__info">
+                            <h4>María González</h4>
+                            <p>CEO de TechStart</p>
+                            <div class="testimonial__rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial__card">
+                    <div class="testimonial__content">
+                        "El soporte 24/7 de Clear-Tech nos ha salvado en múltiples ocasiones. Su equipo es rápido, profesional y siempre encuentra la solución."
+                    </div>
+                    <div class="testimonial__author">
+                        <img src="https://via.placeholder.com/60x60/1e40af/ffffff?text=CR" alt="Carlos Rodríguez" class="testimonial__photo">
+                        <div class="testimonial__info">
+                            <h4>Carlos Rodríguez</h4>
+                            <p>Director IT de RetailCorp</p>
+                            <div class="testimonial__rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial__card">
+                    <div class="testimonial__content">
+                        "La migración a la nube fue perfecta. Cero interrupciones, cero pérdida de datos. Clear-Tech hizo que pareciera fácil."
+                    </div>
+                    <div class="testimonial__author">
+                        <img src="https://via.placeholder.com/60x60/1e40af/ffffff?text=AM" alt="Ana Martínez" class="testimonial__photo">
+                        <div class="testimonial__info">
+                            <h4>Ana Martínez</h4>
+                            <p>Gerente de Operaciones de LogiPro</p>
+                            <div class="testimonial__rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario de Contacto -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <div class="contact__content">
+                <div class="contact__info">
+                    <h2 class="contact__title">¿Listo para transformar tu empresa?</h2>
+                    <p class="contact__subtitle">Recibe una propuesta personalizada en menos de 2 horas</p>
+                    <div class="contact__features">
+                        <div class="contact__feature">
+                            <i class="fas fa-clock"></i>
+                            <span>Respuesta en menos de 2 horas</span>
+                        </div>
+                        <div class="contact__feature">
+                            <i class="fas fa-gift"></i>
+                            <span>Consulta 100% gratuita</span>
+                        </div>
+                        <div class="contact__feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Datos protegidos y confidenciales</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact__form" id="contact-form">
+                    <div class="form__group">
+                        <label for="name" class="form__label">Nombre completo</label>
+                        <input type="text" id="name" name="name" class="form__input" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="email" class="form__label">Email corporativo</label>
+                        <input type="email" id="email" name="email" class="form__input" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="company" class="form__label">Empresa</label>
+                        <input type="text" id="company" name="company" class="form__input" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="phone" class="form__label">Teléfono</label>
+                        <input type="tel" id="phone" name="phone" class="form__input" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="service" class="form__label">¿En qué podemos ayudarte?</label>
+                        <select id="service" name="service" class="form__input" required>
+                            <option value="">Selecciona un servicio</option>
+                            <option value="consultoria">Consultoría IT</option>
+                            <option value="desarrollo">Desarrollo de Software</option>
+                            <option value="cloud">Infraestructura Cloud</option>
+                            <option value="seguridad">Ciberseguridad</option>
+                            <option value="soporte">Soporte Técnico</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    <div class="form__group">
+                        <label for="message" class="form__label">Mensaje (opcional)</label>
+                        <textarea id="message" name="message" class="form__input" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full">Enviar Consulta</button>
+                    <p class="form__disclaimer">
+                        Respuesta garantizada en menos de 2 horas. Consulta 100% gratuita.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calendario Section -->
+    <section class="calendar" id="calendario">
+        <div class="container">
+            <div class="calendar__content">
+                <h2 class="calendar__title">Agenda tu Consulta Gratuita</h2>
+                <p class="calendar__subtitle">Elige el mejor momento para hablar con nuestros expertos</p>
+                <div class="calendar__microcopy">
+                    <p>Solo 30 minutos pueden cambiar tu empresa</p>
+                    <p>Sin compromiso, solo valor</p>
+                    <p>Disponibilidad inmediata</p>
+                </div>
+                <div class="calendar__embed">
+                    <iframe 
+                        src="https://calendar.google.com/calendar/embed?src=tu-email%40gmail.com&ctz=America%2FMexico_City"
+                        style="border: 0" 
+                        width="600" 
+                        height="400" 
+                        frameborder="0" 
+                        scrolling="no">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <div class="footer__brand">
+                        <img src="logo-cleartech.svg" alt="Clear-Tech Logo" class="footer__logo">
+                    </div>
+                    <p class="footer__description">Transformamos tu negocio con tecnología que funciona.</p>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="footer__social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="footer__social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="footer__social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer__section">
+                    <h4 class="footer__subtitle">Servicios</h4>
+                    <ul class="footer__links">
+                        <li><a href="#servicios" class="footer__link">Consultoría IT</a></li>
+                        <li><a href="#servicios" class="footer__link">Desarrollo de Software</a></li>
+                        <li><a href="#servicios" class="footer__link">Infraestructura Cloud</a></li>
+                        <li><a href="#servicios" class="footer__link">Ciberseguridad</a></li>
+                        <li><a href="#servicios" class="footer__link">Soporte 24/7</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h4 class="footer__subtitle">Recursos</h4>
+                    <ul class="footer__links">
+                        <li><a href="#casos" class="footer__link">Casos de Éxito</a></li>
+                        <li><a href="#testimonios" class="footer__link">Testimonios</a></li>
+                        <li><a href="#" class="footer__link">Blog</a></li>
+                        <li><a href="#" class="footer__link">Whitepapers</a></li>
+                        <li><a href="#" class="footer__link">Webinars</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h4 class="footer__subtitle">Contacto</h4>
+                    <div class="footer__contact">
+                        <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                        <p><i class="fas fa-envelope"></i> hola@clear-tech.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Tech Street, Silicon Valley, CA</p>
+                        <p><i class="fas fa-clock"></i> Lun-Vie: 8:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <div class="footer__closing-brand">
+                    <img src="logo-cleartech.svg" alt="Clear-Tech Logo" class="footer__logo footer__logo--small">
+                </div>
+                <div class="footer__certifications">
+                    <div class="certification__badge">
+                        <img src="https://via.placeholder.com/60x60/1e40af/ffffff?text=ISO" alt="ISO 27001">
+                        <span>ISO 27001</span>
+                    </div>
+                    <div class="certification__badge">
+                        <img src="https://via.placeholder.com/60x60/1e40af/ffffff?text=MS" alt="Microsoft Partner">
+                        <span>Microsoft Partner</span>
+                    </div>
+                    <div class="certification__badge">
+                        <img src="https://via.placeholder.com/60x60/1e40af/ffffff?text=GC" alt="Google Cloud">
+                        <span>Google Cloud</span>
+                    </div>
+                    <div class="certification__badge">
+                        <img src="https://via.placeholder.com/60x60/1e40af/ffffff?text=AWS" alt="AWS Partner">
+                        <span>AWS Partner</span>
+                    </div>
+                </div>
+                <div class="footer__legal">
+                    <p>&copy; 2024 Clear-Tech. Todos los derechos reservados.</p>
+                    <div class="footer__legal-links">
+                        <a href="#" class="footer__legal-link">Política de Privacidad</a>
+                        <a href="#" class="footer__legal-link">Términos de Servicio</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

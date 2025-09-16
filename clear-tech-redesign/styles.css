@@ -1558,6 +1558,18 @@ p {
   gap: 24px;
 }
 
+.footer__closing-brand {
+  flex: 1 1 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.footer__logo--small {
+  height: 36px;
+  max-width: 140px;
+}
+
 .footer__certifications {
   display: flex;
   gap: 24px;
@@ -1710,6 +1722,11 @@ p {
   .footer__bottom {
     flex-direction: column;
     text-align: center;
+  }
+
+  .footer__closing-brand {
+    order: -1;
+    margin-bottom: 16px;
   }
   
   .footer__certifications {

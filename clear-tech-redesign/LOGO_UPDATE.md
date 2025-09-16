@@ -139,3 +139,5 @@ Se ha actualizado el sitio web para usar el logo oficial de Clear-Tech obtenido 
 **El sitio web ahora muestra el logo oficial de Clear-Tech obtenido de su página web oficial, manteniendo la identidad visual auténtica de la empresa.**
 
 
+
+
