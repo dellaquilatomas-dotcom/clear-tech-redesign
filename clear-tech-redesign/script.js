@@ -2,6 +2,43 @@
 
 document.addEventListener('DOMContentLoaded', function() {
     
+    // ===== CONTROL DE VIDEO DE FONDO =====
+    const backgroundVideo = document.getElementById('background-video');
+    
+    if (backgroundVideo) {
+        // Asegurar que el video se reproduzca automáticamente
+        backgroundVideo.play().catch(function(error) {
+            console.log('Error al reproducir el video automáticamente:', error);
+            // Si falla la reproducción automática, intentar reproducir cuando el usuario interactúe
+            document.addEventListener('click', function() {
+                backgroundVideo.play().catch(function(err) {
+                    console.log('Error al reproducir el video:', err);
+                });
+            }, { once: true });
+        });
+        
+        // Reiniciar el video si se pausa
+        backgroundVideo.addEventListener('pause', function() {
+            this.play().catch(function(error) {
+                console.log('Error al reanudar el video:', error);
+            });
+        });
+        
+        // Asegurar que el video esté en bucle
+        backgroundVideo.addEventListener('ended', function() {
+            this.currentTime = 0;
+            this.play().catch(function(error) {
+                console.log('Error al reiniciar el video:', error);
+            });
+        });
+        
+        // Optimizar para dispositivos móviles
+        if (window.innerWidth <= 768) {
+            backgroundVideo.muted = true;
+            backgroundVideo.playsInline = true;
+        }
+    }
+    
     // ===== NAVEGACIÓN MÓVIL =====
     const navToggle = document.getElementById('nav-toggle');
     const navMenu = document.getElementById('nav-menu');
